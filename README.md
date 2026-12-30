@@ -1,4 +1,4 @@
-# Cyber Field Notes: Ali Jama
+# IT Support Labs: Ali Jama
 
 Hands-on IT support and security labs, written up the way I would document real work. I'm targeting **1st-line IT support / service desk** roles, with a longer-term goal of identity and access management (IAM) and cloud security.
 
